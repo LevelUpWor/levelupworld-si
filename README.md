@@ -1,10 +1,10 @@
 # levelupworld
 
-Public site and project showcase for Level Up World LLC (https://levelupworld.io). Next.js App Router, static output, no database.
+Public site and project showcase for Level Up World LLC (https://levelupworld.si). Next.js App Router, static output, no database.
 
 ## Pages
 
-- `/` company home and featured work
+- `/` company home, fail-closed verification layer, and other projects
 - `/projects` all projects with a stage filter
 - `/projects/[slug]` one project
 - `/about`

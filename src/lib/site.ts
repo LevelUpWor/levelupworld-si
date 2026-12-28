@@ -1,1 +1,1 @@
-export const SITE_ORIGIN = "https://levelupworld.io";
+export const SITE_ORIGIN = "https://levelupworld.si";

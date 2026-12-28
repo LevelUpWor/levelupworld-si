@@ -7,13 +7,18 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_ORIGIN),
   title: { default: "LevelUpWorld | Level Up World LLC", template: "%s | LevelUpWorld" },
   description:
-    "Level Up World LLC builds secure, governed autonomous AI agents. Browse the hackathon projects and tools we are building.",
+    "Level Up World LLC builds a deterministic, fail-closed verification layer for autonomous AI agents, with allowed, held-for-review, or blocked outcomes and replayable receipts.",
   openGraph: {
     title: "LevelUpWorld | Level Up World LLC",
-    description: "Secure, governed autonomous AI agents and the projects we are building.",
+    description: "A deterministic, fail-closed verification layer for autonomous AI agents.",
     url: SITE_ORIGIN,
     siteName: "LevelUpWorld",
     type: "website",
+  },
+  twitter: {
+    card: "summary",
+    title: "LevelUpWorld | Level Up World LLC",
+    description: "A deterministic, fail-closed verification layer for autonomous AI agents.",
   },
 };
 

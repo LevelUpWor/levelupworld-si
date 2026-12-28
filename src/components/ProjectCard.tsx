@@ -25,12 +25,18 @@ export function LinkRow({ project }: { project: Project }) {
   );
 }
 
-export function ProjectCard({ project }: { project: Project }) {
+export function ProjectCard({
+  project,
+  showDeadline = true,
+}: {
+  project: Project;
+  showDeadline?: boolean;
+}) {
   return (
     <article className="card project">
       <div className="meta">
         <span className={`badge ${project.stage}`}>{project.status}</span>
-        <Deadline iso={project.deadline} label={project.deadlineLabel} />
+        {showDeadline ? <Deadline iso={project.deadline} label={project.deadlineLabel} /> : null}
       </div>
       <h3>
         <Link href={`/projects/${project.slug}`}>{project.name}</Link>

@@ -11,8 +11,11 @@ export default function About() {
     <section aria-labelledby="about">
       <h1 id="about" style={{ fontSize: "2.4rem" }}>About</h1>
       <p className="lead">
-        Level Up World LLC, based in Vancouver, Washington, builds secure, human-approved AI agents and
-        the tools around them.
+        Level Up World LLC, based in Vancouver, Washington, builds a deterministic, fail-closed
+        verification layer for autonomous AI agents. An agent may propose an action; a separate
+        verifier checks it against an explicit, versioned policy and returns allowed, held for human
+        review, or blocked, with a receipt for every decision. The work is early stage and tested in
+        an internal sandbox.
       </p>
       <p>
         The projects on this site are built for hackathons and programs. Each one lists what is
