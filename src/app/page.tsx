@@ -39,7 +39,7 @@ export default function Home() {
       </section>
 
       <section id="research" aria-labelledby="research-h">
-        <h2 id="research-h">Research &amp; Development</h2>
+        <h2 id="research-h">Research & Development</h2>
         <div className="grid">
           <div className="card">
             <h3>Multi-agent orchestration</h3>
@@ -50,11 +50,11 @@ export default function Home() {
             <p>Policy-enforced access to APIs, data and systems, with least privilege, scoped credentials and human approval gates.</p>
           </div>
           <div className="card">
-            <h3>Governance &amp; audit</h3>
+            <h3>Governance & audit</h3>
             <p>Tamper-evident logs, policy engines and evaluation pipelines aligned to NIST, SOC 2, HIPAA and FedRAMP-style controls.</p>
           </div>
           <div className="card">
-            <h3>Evaluation &amp; safety</h3>
+            <h3>Evaluation & safety</h3>
             <p>Continuous red-teaming, regression suites and monitoring so agent behavior stays predictable in production.</p>
           </div>
         </div>
@@ -76,14 +76,14 @@ export default function Home() {
             <p>Compliance-first deployments with strong isolation, data residency and traceability.</p>
           </div>
           <div className="card">
-            <h3>Banking &amp; finance</h3>
+            <h3>Banking & finance</h3>
             <p>Risk-aware agents for onboarding, reconciliation, reporting and mortgage workflows.</p>
           </div>
         </div>
       </section>
 
       <section id="trust" aria-labelledby="trust-h">
-        <h2 id="trust-h">Security &amp; Trust</h2>
+        <h2 id="trust-h">Security & Trust</h2>
         <div className="grid">
           <div className="card">
             <h3>Zero-trust by design</h3>
@@ -96,6 +96,10 @@ export default function Home() {
           <div className="card">
             <h3>Full observability</h3>
             <p>Every agent decision, tool call and data access is logged and reviewable.</p>
+          </div>
+          <div className="card">
+            <h3>Sandbox validation</h3>
+            <p>Deterministic test suites and receipt replay — every metric traceable to a replayable run.</p>
           </div>
         </div>
       </section>
