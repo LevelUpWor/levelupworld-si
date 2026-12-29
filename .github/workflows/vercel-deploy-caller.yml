@@ -1,0 +1,36 @@
+name: Vercel deploy
+
+# Level Up World LLC - backup deploy path A (GitHub Actions).
+# - push to ci/vercel-preview -> PREVIEW deploy only
+# - workflow_dispatch with target=production -> production (manual, explicit)
+# - workflow_dispatch with target=preview (default) -> preview
+# No pull_request trigger, and no push trigger on main or any other branch.
+
+on:
+  push:
+    branches:
+      - ci/vercel-preview
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "preview or production"
+        type: choice
+        options: [preview, production]
+        default: preview
+
+permissions:
+  contents: read
+
+concurrency:
+  group: vercel-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  vercel:
+    uses: ./.github/workflows/vercel-deploy-reusable.yml
+    with:
+      target: ${{ (github.event_name == 'workflow_dispatch' && inputs.target == 'production') && 'production' || 'preview' }}
+    secrets:
+      VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+      VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+      VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
