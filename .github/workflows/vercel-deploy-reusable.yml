@@ -80,16 +80,8 @@ jobs:
       - name: Deploy prebuilt (preview)
         if: inputs.target != 'production'
         run: |
-          vercel deploy --prebuilt --token="$VERCEL_TOKEN" > deploy.json
-          node -e '
-            const d = JSON.parse(require("fs").readFileSync("deploy.json", "utf8")).deployment || {};
-            console.log("deployment_id=" + d.id);
-            console.log("deployment_url=" + d.url);
-            console.log("target=" + d.target + " environment=" + d.environment + " readyState=" + d.readyState);
-            if (d.target === "production" || d.environment === "production") { console.error("::error::preview run produced a production deployment"); process.exit(1); }
-            if (d.readyState !== "READY") { console.error("::error::deployment not READY"); process.exit(1); }
-            require("fs").appendFileSync(process.env.GITHUB_STEP_SUMMARY, "Preview " + d.id + ": " + d.url + "\n");
-          '
+          vercel deploy --prebuilt --token="$VERCEL_TOKEN" > deploy.out
+          node .github/scripts/check-preview-deploy.js deploy.out
 
       - name: Pull project settings (production)
         if: inputs.target == 'production'
