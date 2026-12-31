@@ -49,3 +49,8 @@ dl.facts dd{margin:0}
 footer{padding:40px 6vw;color:var(--mu);border-top:1px solid var(--line);text-align:center}
 footer a{margin:0 8px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.principles,.policy{max-width:760px;padding-left:22px;color:var(--mu)}
+.principles li,.policy li{margin:0 0 12px}
+.principles strong{color:var(--tx)}
+.detail-text{max-width:760px}
