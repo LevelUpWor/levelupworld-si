@@ -124,7 +124,7 @@
       "deadline": "2026-12-22T12:00:00-08:00",
       "deadlineLabel": "Dec 22, 2026, 12:00 PM PT",
       "tech": ["TypeScript", "Atlassian Forge", "Rovo", "MCP"],
-      "note": "Not yet installed on an Atlassian site. A local preview with a labeled demo data set runs from the repository.",
+      "note": "The Codegeist deadline has closed. This page does not claim a Devpost submission. Not yet installed on an Atlassian site. A local preview with a labeled demo data set runs from the repository.",
       "visibility": "public",
       "links": {
         "demo": null,
@@ -146,7 +146,7 @@
       "deadline": "2026-12-22T12:00:00-08:00",
       "deadlineLabel": "Dec 22, 2026, 12:00 PM PT",
       "tech": ["JavaScript", "Atlassian Forge", "Rovo", "MCP", "Grok"],
-      "note": "Not yet installed on an Atlassian site. The rules engine and sample sprint run from the repository.",
+      "note": "The Codegeist deadline has closed. This page does not claim a Devpost submission. Not yet installed on an Atlassian site. The rules engine and sample sprint run from the repository.",
       "visibility": "public",
       "links": {
         "demo": null,
